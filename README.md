@@ -5,7 +5,7 @@
 <br><br>
 
 <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat">
-  <img src="assets/download-button.svg" width="320" height="64" alt="Download Traverse für Windows x64" />
+  <img src="assets/download-button.svg" width="380" height="68" alt="Download Traverse für Windows x64" />
 </a>
 
 <br><br>
