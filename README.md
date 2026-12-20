@@ -7,14 +7,20 @@
 
 <br>
 
-[![Download Traverse für Windows](https://img.shields.io/badge/⬇_DOWNLOAD_FÜR_WINDOWS-Traverse__Setup__Updater.bat-0EA5E9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat)
+<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat">
+  <img src="assets/download-button.svg" width="320" height="64" alt="Download Traverse für Windows x64" />
+</a>
 
 <br>
+
+<sub>[Alle Releases &amp; ZIP-Pakete](https://github.com/Kinimod9/Traverse-Releases/releases/latest) · [Changelog](https://github.com/Kinimod9/Traverse-Releases/releases/latest) · [Problem melden](https://github.com/Kinimod9/Traverse-Releases/issues)</sub>
+
+<br><br>
 
 ![Version](https://img.shields.io/github/v/release/Kinimod9/Traverse-Releases?label=Version&color=10B981&style=flat-square)
 ![Platform](https://img.shields.io/badge/Plattform-Windows%20x64-0078D4?style=flat-square)
 ![Size](https://img.shields.io/badge/Download-~610%20MB%20(Updates%20~50%20MB)-6366F1?style=flat-square)
-![Savegames](https://img.shields.io/badge/Auto--Updater-Spielstände%20bleiben%20erhalten-F59E0B?style=flat-square)
+![Savegames](https://img.shields.io/badge/Auto--Updater-Spielst%C3%A4nde%20bleiben%20erhalten-F59E0B?style=flat-square)
 
 </div>
 
@@ -78,7 +84,7 @@ Sobald eine neue Version erscheint, weist dich **Traverse** im Hauptmenü automa
 <details>
 <summary><b>🛠️ Manuelle Installation (ohne .bat-Skript)</b></summary>
 <br>
-Alternativ kannst du auf der <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest">Release-Seite</a> einfach <code>Traverse_Full_v1.0.zip</code> herunterladen, in einen beliebigen Ordner entpacken und <code>Traverse.exe</code> direkt starten.
+Alternativ kannst du auf der <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest">Release-Seite</a> einfach <code>Traverse_Full_v1.0.zip</code> herunterladen und komplett entpacken. <code>Traverse.exe</code> liegt direkt im entpackten Ordner (zusammen mit <code>Traverse_Data/</code> und den nötigen DLLs).
 </details>
 
 ---

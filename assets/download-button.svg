@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="64" viewBox="0 0 320 64" role="img" aria-label="Download Traverse for Windows">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-10%" width="110%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0284c7" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="316" height="60" rx="12" fill="url(#bg)" filter="url(#shadow)"/>
+  <rect x="2" y="2" width="316" height="60" rx="12" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <!-- Crisp Windows logo -->
+  <g transform="translate(24, 18)" fill="#ffffff">
+    <rect x="0" y="0" width="12.5" height="12.5" rx="1.5"/>
+    <rect x="14.5" y="0" width="12.5" height="12.5" rx="1.5"/>
+    <rect x="0" y="14.5" width="12.5" height="12.5" rx="1.5"/>
+    <rect x="14.5" y="14.5" width="12.5" height="12.5" rx="1.5"/>
+  </g>
+  <!-- Button text -->
+  <text x="68" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Download Traverse</text>
+  <text x="68" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="rgba(255,255,255,0.88)">Windows x64  ·  Installer &amp; Auto-Updater</text>
+  <!-- Download arrow icon -->
+  <g transform="translate(274, 21)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 1v14"/>
+    <path d="M5 10l6 6 6-6"/>
+    <path d="M2 20h18"/>
+  </g>
+</svg>
