@@ -1,29 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="380" height="68" viewBox="0 0 380 68" role="img" aria-label="Download Traverse for Windows">
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="62" viewBox="0 0 320 62" role="img" aria-label="Download Traverse for Windows x64">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0ea5e9"/>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#0ea5e9"/>
       <stop offset="100%" stop-color="#2563eb"/>
     </linearGradient>
-    <filter id="shadow" x="-5%" y="-10%" width="110%" height="130%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0284c7" flood-opacity="0.32"/>
-    </filter>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.08"/>
+    </linearGradient>
   </defs>
-  <rect x="4" y="4" width="372" height="60" rx="12" fill="url(#bg)" filter="url(#shadow)"/>
-  <rect x="4" y="4" width="372" height="60" rx="12" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
-  <!-- Crisp Windows logo -->
-  <g transform="translate(26, 20)" fill="#ffffff">
-    <rect x="0" y="0" width="12.5" height="12.5" rx="1.5"/>
-    <rect x="14.5" y="0" width="12.5" height="12.5" rx="1.5"/>
-    <rect x="0" y="14.5" width="12.5" height="12.5" rx="1.5"/>
-    <rect x="14.5" y="14.5" width="12.5" height="12.5" rx="1.5"/>
+  <rect x="1" y="1" width="318" height="60" rx="14" fill="url(#btnGrad)"/>
+  <rect x="1" y="1" width="318" height="60" rx="14" fill="url(#shine)"/>
+  <rect x="1.5" y="1.5" width="317" height="59" rx="13.5" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1"/>
+  <!-- Windows 11 crisp 4-pane logo -->
+  <g transform="translate(26, 19)" fill="#ffffff">
+    <rect x="0" y="0" width="11" height="11" rx="2"/>
+    <rect x="13" y="0" width="11" height="11" rx="2"/>
+    <rect x="0" y="13" width="11" height="11" rx="2"/>
+    <rect x="13" y="13" width="11" height="11" rx="2"/>
   </g>
-  <!-- Button text -->
-  <text x="72" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Download Traverse</text>
-  <text x="72" y="49" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="rgba(255,255,255,0.88)">Windows x64  ·  Installer &amp; Updater</text>
-  <!-- Download arrow icon -->
-  <g transform="translate(332, 23)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 1v14"/>
-    <path d="M4 10l6 6 6-6"/>
-    <path d="M1 20h18"/>
+  <!-- Title & subtitle -->
+  <text x="66" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#ffffff" letter-spacing="0.2">Download Traverse</text>
+  <text x="66" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="rgba(255,255,255,0.88)">Windows x64  ·  v1.0  ·  Installer</text>
+  <!-- Right chevron/download icon -->
+  <g transform="translate(278, 22)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1v12"/>
+    <path d="M4 8.5l5 5 5-5"/>
+    <path d="M2 17.5h14"/>
   </g>
 </svg>

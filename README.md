@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="900" alt="Traverse — Mond- & Mars-Erkundung in 3D" />
+<img src="assets/hero-banner.png" width="900" alt="Traverse — Mond- & Mars-Erkundung in 3D" />
 
 <br><br>
 
-<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat">
-  <img src="assets/download-button.svg" width="380" height="68" alt="Download Traverse für Windows x64" />
-</a>
+<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse für Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="Alle Releases &amp; ZIP-Pakete" /></a>
 
 <br><br>
 
-[Aktuelle Version v1.0](https://github.com/Kinimod9/Traverse-Releases/releases/latest) · [Alle Releases](https://github.com/Kinimod9/Traverse-Releases/releases) · [Feedback / Bug melden](https://github.com/Kinimod9/Traverse-Releases/issues)
+<sub>Windows 10/11 (64-Bit) &nbsp;·&nbsp; ~610 MB (Updates ~50 MB) &nbsp;·&nbsp; Kostenlos &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Bug melden</a></sub>
 
 </div>
 
