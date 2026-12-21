@@ -259,9 +259,9 @@ Erstellt mit Unity.
 
 <table>
 <tr>
-<td align="center" width="160"><a href="https://github.com/Kinimod9"><img src="https://avatars.githubusercontent.com/u/189222581?v=4" width="64" height="64" alt="Kinimod9" /><br><b>Kinimod9</b></a><br><sub>Idee & Entwicklung</sub></td>
-<td align="center" width="160"><a href="https://github.com/apps/gemini-cli"><img src="https://avatars.githubusercontent.com/in/1473539?v=4" width="64" height="64" alt="Gemini" /><br><b>Gemini</b></a><br><sub>Mitentwicklung<br>(Google Antigravity)</sub></td>
-<td align="center" width="160"><a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4" width="64" height="64" alt="Claude" /><br><b>Claude</b></a><br><sub>Installer & README<br>(Anthropic)</sub></td>
+<td align="center" valign="top" width="160"><a href="https://github.com/Kinimod9"><img src="https://avatars.githubusercontent.com/u/189222581?v=4" width="64" height="64" alt="Kinimod9" /><br><b>Kinimod9</b></a><br><sub>Idee & Entwicklung</sub></td>
+<td align="center" valign="top" width="160"><a href="https://github.com/apps/gemini-cli"><img src="https://avatars.githubusercontent.com/in/1473539?v=4" width="64" height="64" alt="Gemini" /><br><b>Gemini</b></a><br><sub>Mitentwicklung<br>(Google Antigravity)</sub></td>
+<td align="center" valign="top" width="160"><a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4" width="64" height="64" alt="Claude" /><br><b>Claude</b></a><br><sub>Installer & README<br>(Anthropic)</sub></td>
 </tr>
 </table>
 
