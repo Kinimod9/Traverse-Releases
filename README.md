@@ -8,12 +8,9 @@ Auf echten NASA-Höhendaten – mit Missionen, Laser-Scans, Staubstürmen und ei
 
 <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse für Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="Alle Releases &amp; ZIP-Pakete" /></a>
 
-[![Version](https://img.shields.io/github/v/release/Kinimod9/Traverse-Releases?label=Version&style=flat-square&labelColor=161b22&color=0ea5e9)](https://github.com/Kinimod9/Traverse-Releases/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0ea5e9?style=flat-square&labelColor=161b22)](#systemanforderungen)
-[![Preis](https://img.shields.io/badge/Preis-kostenlos-0ea5e9?style=flat-square&labelColor=161b22)](#installation)
-[![Sprachen](https://img.shields.io/badge/Sprachen-Deutsch%20%7C%20English-0ea5e9?style=flat-square&labelColor=161b22)](#highlights)
+<img src="assets/info-bar.svg" width="618" height="40" alt="Windows 10 &amp; 11 · 64-Bit · Kostenlos · Deutsch &amp; English · ca. 620 MB" />
 
-<sub>Download ~620 MB &nbsp;·&nbsp; Updates ~50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
+<sub>Updates ca. 50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
 
 </div>
 
@@ -252,9 +249,21 @@ Das Spiel selbst baut diese Verbindungen auf:
 
 Die NASA-Daten sind gemeinfrei (Public Domain). Traverse ist ein unabhängiges Projekt und steht in keiner Verbindung zur NASA, die NASA unterstützt oder empfiehlt es nicht.
 
-Erstellt mit Unity. Entwickelt mit Unterstützung von **Gemini** (Google Antigravity) und **Claude** (Anthropic).
+Erstellt mit Unity.
 
 <!-- TODO: Nutzungsbedingungen (z. B. "Kostenlos zur privaten Nutzung, Weitergabe nur ueber diese Seite") und Herkunft des Banner-Bilds ergaenzen -->
+
+---
+
+## Mitwirkende
+
+<table>
+<tr>
+<td align="center" width="160"><a href="https://github.com/Kinimod9"><img src="https://avatars.githubusercontent.com/u/189222581?v=4" width="64" height="64" alt="Kinimod9" /><br><b>Kinimod9</b></a><br><sub>Idee & Entwicklung</sub></td>
+<td align="center" width="160"><a href="https://github.com/apps/gemini-cli"><img src="https://avatars.githubusercontent.com/in/1473539?v=4" width="64" height="64" alt="Gemini" /><br><b>Gemini</b></a><br><sub>Mitentwicklung<br>(Google Antigravity)</sub></td>
+<td align="center" width="160"><a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4" width="64" height="64" alt="Claude" /><br><b>Claude</b></a><br><sub>Installer & README<br>(Anthropic)</sub></td>
+</tr>
+</table>
 
 ---
 
