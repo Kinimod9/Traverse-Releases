@@ -8,7 +8,7 @@ Auf echten NASA-Höhendaten – mit Missionen, Laser-Scans, Staubstürmen und ei
 
 <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse für Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="Alle Releases &amp; ZIP-Pakete" /></a>
 
-<img src="assets/info-bar.svg" width="618" height="40" alt="Windows 10 &amp; 11 · 64-Bit · Kostenlos · Deutsch &amp; English · ca. 620 MB" />
+<img src="assets/info-bar.svg" width="524" height="34" alt="Windows 10 &amp; 11 · 64-Bit · Kostenlos · Deutsch &amp; English · ca. 620 MB" />
 
 <sub>Updates ca. 50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
 
