@@ -1,6 +1,10 @@
 {
   "version": "1.0",
   "downloadUrl": "https://github.com/Kinimod9/Traverse-Releases/releases/download/v1.0/Traverse_App_v1.0.zip",
+  "sha256": "7c146cd706177b21779e570eebc4a198d268be05629cf9325322c8f856634c40",
+  "appSizeMB": 50,
   "fullDownloadUrl": "https://github.com/Kinimod9/Traverse-Releases/releases/download/v1.0/Traverse_Full_v1.0.zip",
+  "fullSha256": "4c7a53b9f727f81879ff85f842dd9ff46c361e2ed321f09ee9d79fa57cfd3b51",
+  "fullSizeMB": 618,
   "notes": "Traverse v1.0 Erstveroeffentlichung (Windows x64): Mond & Mars, 6 Evolutions-Fahrzeuge, Missionen, Staubsturm, weiche Partikel und Auto-Updater."
 }
