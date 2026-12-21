@@ -159,7 +159,7 @@ Mit `H` blendest du im Spiel jederzeit die vollständige Steuerung des aktuellen
 </td></tr>
 </table>
 
-| Allgemein | |
+| Allgemein | Aktion |
 | :--- | :--- |
 | `C` · Maus · `Alt` | Kamera-Ansicht · Umsehen · Zoom |
 | `Tab` | Kommandozentrale |
