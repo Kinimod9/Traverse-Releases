@@ -2,27 +2,18 @@
 
 <img src="assets/hero-banner.png" width="900" alt="Traverse — Mond- & Mars-Erkundung in 3D" />
 
-<br><br>
+### Erkunde Mond und Mars mit Rovern und Raketen-Hoppern
 
-**Erkunde Mond und Mars mit Rovern und Raketen-Hoppern – auf echten NASA-Höhendaten,<br>mit Missionen, Laser-Scans, Staubstürmen und einem Karriere-Modus.**
-
-<br>
-
-[![Version](https://img.shields.io/github/v/release/Kinimod9/Traverse-Releases?label=Version&color=0ea5e9)](https://github.com/Kinimod9/Traverse-Releases/releases/latest)
-[![Plattform](https://img.shields.io/badge/Plattform-Windows%2010%20%7C%2011%20(x64)-2563eb)](#systemanforderungen)
-[![Downloads](https://img.shields.io/github/downloads/Kinimod9/Traverse-Releases/total?label=Downloads&color=38bdf8)](https://github.com/Kinimod9/Traverse-Releases/releases)
-
-<br>
+Auf echten NASA-Höhendaten – mit Missionen, Laser-Scans, Staubstürmen und einem Karriere-Modus.
 
 <a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse für Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="Alle Releases &amp; ZIP-Pakete" /></a>
 
-<br><br>
+[![Version](https://img.shields.io/github/v/release/Kinimod9/Traverse-Releases?label=Version&style=flat-square&labelColor=161b22&color=0ea5e9)](https://github.com/Kinimod9/Traverse-Releases/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0ea5e9?style=flat-square&labelColor=161b22)](#systemanforderungen)
+[![Preis](https://img.shields.io/badge/Preis-kostenlos-0ea5e9?style=flat-square&labelColor=161b22)](#installation)
+[![Sprachen](https://img.shields.io/badge/Sprachen-Deutsch%20%7C%20English-0ea5e9?style=flat-square&labelColor=161b22)](#highlights)
 
-<sub>Kostenlos &nbsp;·&nbsp; Download ~620 MB, Updates ~50 MB &nbsp;·&nbsp; Deutsch & Englisch &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
-
-<br><br>
-
-[Highlights](#highlights) · [Installation](#installation) · [Updates](#updates) · [Steuerung](#steuerung) · [Systemanforderungen](#systemanforderungen) · [Fehlerbehebung](#fehlerbehebung) · [Datenquellen](#datenquellen--danksagung)
+<sub>Download ~620 MB &nbsp;·&nbsp; Updates ~50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
 
 </div>
 
@@ -30,13 +21,50 @@
 
 ## Highlights
 
-| | |
-| :--- | :--- |
-| **Echte Welten** | Mond und Mars auf Basis echter NASA-Höhenmodelle (LRO LOLA, MGS MOLA), mit Tag-/Nachtzyklus und 3D-Globuskarte |
-| **6 Fahrzeuge** | Eine Entwicklungsreihe vom 4×4-Solar-Scout bis zum Raketen-Hopper und Heavy VTOL – Rover und Hopper jederzeit per `V` wechseln |
-| **Missionen** | Wegpunkte, Laser-Scans, sanfte Landungen, Funk von *Mission Control* und Mars-Staubstürme |
-| **Kommandozentrale** | Karte, Missions-Log und 3D-Hangar mit Upgrades; dazu ein interaktives 3D-Sonnensystem |
-| **Spielmodi** | Karriere mit Upgrades und Science-Punkten, freie Sandbox und Challenges |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Echte Welten**<br>
+Mond und Mars auf Basis echter NASA-Höhenmodelle (LRO LOLA, MGS MOLA), mit Tag-/Nachtzyklus und 3D-Globuskarte.
+
+</td>
+<td width="50%" valign="top">
+
+**6 Fahrzeuge**<br>
+Eine Entwicklungsreihe vom 4×4-Solar-Scout bis zum Raketen-Hopper und Heavy VTOL – Rover und Hopper jederzeit per `V` wechseln.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Missionen**<br>
+Wegpunkte, Laser-Scans, sanfte Landungen, Funk von *Mission Control* und Mars-Staubstürme.
+
+</td>
+<td valign="top">
+
+**Karriere, Sandbox & Challenges**<br>
+Upgrades und Science-Punkte in der Karriere, freies Erkunden in der Sandbox und Challenges für zwischendurch.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Kommandozentrale**<br>
+Karte, Missions-Log und 3D-Hangar mit Upgrades – alles mit `Tab` erreichbar.
+
+</td>
+<td valign="top">
+
+**3D-Sonnensystem**<br>
+Ein interaktives Sonnensystem mit Steckbriefen zu jedem Himmelskörper; per Doppelklick direkt zum Globus.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -144,7 +172,7 @@ Mit `H` blendest du im Spiel jederzeit die vollständige Steuerung des aktuellen
 
 ## Systemanforderungen
 
-| | Mindestens |
+| Komponente | Mindestens |
 | :--- | :--- |
 | **Betriebssystem** | Windows 10 oder 11, 64-Bit |
 | **Arbeitsspeicher** | 8 GB RAM |
@@ -154,7 +182,7 @@ Mit `H` blendest du im Spiel jederzeit die vollständige Steuerung des aktuellen
 
 **Speicherorte**
 
-| | Pfad |
+| Was | Pfad |
 | :--- | :--- |
 | Spiel (Standard) | `%LOCALAPPDATA%\Traverse` |
 | Spielstände & Logs | `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse` |
@@ -222,7 +250,9 @@ Das Spiel selbst baut diese Verbindungen auf:
 | **Mars** | Höhenmodell NASA MGS MOLA 32 px/°, Farbmosaik auf Basis von Viking-Daten |
 | **Erde & Sonne** | NASA Visible Earth „Blue Marble“ und „Earth's City Lights“, NASA SVS / SDO & STEREO Sonnenkarte |
 
-Die NASA-Daten sind gemeinfrei (Public Domain). Traverse ist ein unabhängiges Projekt und steht in keiner Verbindung zur NASA, die NASA unterstützt oder empfiehlt es nicht. Erstellt mit Unity.
+Die NASA-Daten sind gemeinfrei (Public Domain). Traverse ist ein unabhängiges Projekt und steht in keiner Verbindung zur NASA, die NASA unterstützt oder empfiehlt es nicht.
+
+Erstellt mit Unity. Entwickelt mit Unterstützung von **Gemini** (Google Antigravity) und **Claude** (Anthropic).
 
 <!-- TODO: Nutzungsbedingungen (z. B. "Kostenlos zur privaten Nutzung, Weitergabe nur ueber diese Seite") und Herkunft des Banner-Bilds ergaenzen -->
 
