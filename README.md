@@ -1,18 +1,20 @@
-<p align="center"><strong>Deutsch</strong> &nbsp;·&nbsp; <a href="README.en.md">English</a></p>
+<p align="right">
+  <a href="README.md"><img src="./assets/lang-en-active.svg" alt="English" width="88" height="26"></a>&nbsp;<a href="README.de.md"><img src="./assets/lang-de.svg" alt="Deutsch" width="92" height="26"></a>
+</p>
 
 <div align="center">
 
-<img src="assets/hero-banner.png" width="900" alt="Traverse — Mond- & Mars-Erkundung in 3D" />
+<img src="assets/hero-banner.png" width="900" alt="Traverse — Moon &amp; Mars exploration in 3D" />
 
-### Erkunde Mond und Mars mit Rovern und Raketen-Hoppern
+### Explore the Moon and Mars with rovers and rocket hoppers
 
-Auf echten NASA-Höhendaten – mit Missionen, Laser-Scans, Staubstürmen und einem Karriere-Modus.
+Built on real NASA elevation data — with missions, laser scans, dust storms, and a career mode.
 
-<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse für Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="Alle Releases &amp; ZIP-Pakete" /></a>
+<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest/download/Traverse_Setup_Updater.bat"><img src="assets/download-button.svg" width="320" height="62" alt="Download Traverse for Windows x64" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Kinimod9/Traverse-Releases/releases/latest"><img src="assets/releases-button.svg" width="190" height="62" alt="All releases &amp; ZIP packages" /></a>
 
-<img src="assets/info-bar.svg" width="524" height="34" alt="Windows 10 &amp; 11 · 64-Bit · Kostenlos · Deutsch &amp; English · ca. 620 MB" />
+<img src="assets/info-bar.svg" width="524" height="34" alt="Windows 10 &amp; 11 · 64-bit · Free · Deutsch &amp; English · approx. 620 MB" />
 
-<sub>Updates ca. 50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Fehler melden</a></sub>
+<sub>Updates approx. 50 MB &nbsp;·&nbsp; <a href="https://github.com/Kinimod9/Traverse-Releases/issues">Feedback / Report a bug</a></sub>
 
 </div>
 
@@ -24,42 +26,42 @@ Auf echten NASA-Höhendaten – mit Missionen, Laser-Scans, Staubstürmen und ei
 <tr>
 <td width="50%" valign="top">
 
-**Echte Welten**<br>
-Mond und Mars auf Basis echter NASA-Höhenmodelle (LRO LOLA, MGS MOLA), mit Tag-/Nachtzyklus und 3D-Globuskarte.
+**Real worlds**<br>
+The Moon and Mars based on real NASA elevation models (LRO LOLA, MGS MOLA), with a day/night cycle and a 3D globe map.
 
 </td>
 <td width="50%" valign="top">
 
-**6 Fahrzeuge**<br>
-Eine Entwicklungsreihe vom 4×4-Solar-Scout bis zum Raketen-Hopper und Heavy VTOL – Rover und Hopper jederzeit per `V` wechseln.
+**6 vehicles**<br>
+A progression from the 4×4 solar scout to the rocket hopper and heavy VTOL — switch between rover and hopper anytime with `V`.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Missionen**<br>
-Wegpunkte, Laser-Scans, sanfte Landungen, Funk von *Mission Control* und Mars-Staubstürme.
+**Missions**<br>
+Waypoints, laser scans, soft landings, radio chatter from *Mission Control*, and Martian dust storms.
 
 </td>
 <td valign="top">
 
-**Karriere, Sandbox & Challenges**<br>
-Upgrades und Science-Punkte in der Karriere, freies Erkunden in der Sandbox und Challenges für zwischendurch.
+**Career, Sandbox & Challenges**<br>
+Upgrades and science points in Career mode, free exploration in Sandbox, and bite-sized Challenges.
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-**Kommandozentrale**<br>
-Karte, Missions-Log und 3D-Hangar mit Upgrades – alles mit `Tab` erreichbar.
+**Command Center**<br>
+Map, mission log, and 3D hangar with upgrades — all accessible via `Tab`.
 
 </td>
 <td valign="top">
 
-**3D-Sonnensystem**<br>
-Ein interaktives Sonnensystem mit Steckbriefen zu jedem Himmelskörper; per Doppelklick direkt zum Globus.
+**3D Solar System**<br>
+An interactive solar system with profiles for every celestial body; double-click to jump straight to the globe.
 
 </td>
 </tr>
@@ -69,47 +71,47 @@ Ein interaktives Sonnensystem mit Steckbriefen zu jedem Himmelskörper; per Dopp
 
 ## Installation
 
-1. **Installer herunterladen**: oben auf **Download Traverse** klicken (`Traverse_Setup_Updater.bat`, ca. 16 KB).  
-   <sub>Viele Browser fragen bei `.bat`-Dateien nach, ob du sie behalten willst: *Behalten* wählen.</sub>
-2. **Starten**: die Datei per Doppelklick ausführen.  
-   <sub>Falls Windows SmartScreen warnt: *Weitere Informationen → Trotzdem ausführen*.</sub>
-3. **Ordner bestätigen**: Mit *Enter* wird in den Standardordner `%LOCALAPPDATA%\Traverse` installiert, mit `n` wählst du einen anderen Ordner. Liegen dort schon andere Dateien, legt der Installer darin einen Unterordner `Traverse` an.
+1. **Download the installer**: click **Download Traverse** above (`Traverse_Setup_Updater.bat`, approx. 16 KB).  
+   <sub>Many browsers ask whether to keep `.bat` files: choose *Keep*.</sub>
+2. **Launch**: double-click the file to run it.  
+   <sub>If Windows SmartScreen warns you: *More info → Run anyway*.</sub>
+3. **Confirm the folder**: press *Enter* to install into the default folder `%LOCALAPPDATA%\Traverse`, or press `n` to choose another folder. If other files are already there, the installer creates a `Traverse` subfolder inside it.
 
-Der Installer lädt anschließend das Vollpaket (~620 MB), prüft es per SHA-256, entpackt es, legt sich selbst für spätere Updates mit in den Spielordner und bietet eine Desktop-Verknüpfung an. Admin-Rechte sind nicht nötig.
+The installer then downloads the full package (~620 MB), verifies it via SHA-256, extracts it, places a copy of itself in the game folder for future updates, and offers to create a desktop shortcut. Admin rights are not required.
 
 <details>
-<summary><b>Was macht der Installer genau?</b></summary>
+<summary><b>What exactly does the installer do?</b></summary>
 <br>
 
-- Er lädt nur aus diesem Repository: zuerst [`version.json`](version.json) (Versionsnummer, Download-Links, Prüfsummen), dann die passende ZIP-Datei von der Release-Seite.
-- Jede ZIP-Datei wird vor dem Entpacken mit der SHA-256-Prüfsumme aus `version.json` verglichen. Stimmt sie nicht, bricht er ab.
-- Er braucht keine Admin-Rechte, schreibt nichts in die Registry und installiert keinen Hintergrunddienst. Verändert werden nur der Spielordner und, wenn du zustimmst, die Desktop-Verknüpfung.
-- Der komplette Quelltext ist lesbar: [`installer/Traverse_Setup_Updater.bat`](installer/Traverse_Setup_Updater.bat).
+- It only downloads from this repository: first [`version.json`](version.json) (version number, download links, checksums), then the matching ZIP file from the release page.
+- Every ZIP file is verified against the SHA-256 checksum from `version.json` before extraction. If it doesn't match, the installer aborts.
+- It does not require admin rights, writes nothing to the registry, and installs no background service. Only the game folder is modified, plus the desktop shortcut if you agree.
+- The full source code is readable: [`installer/Traverse_Setup_Updater.bat`](installer/Traverse_Setup_Updater.bat).
 
 </details>
 
 <details>
-<summary><b>Manuelle Installation (ZIP direkt entpacken)</b></summary>
+<summary><b>Manual installation (extract ZIP directly)</b></summary>
 <br>
 
-Auf der [Release-Seite](https://github.com/Kinimod9/Traverse-Releases/releases/latest) liegen vier Dateien (`<Version>` = z. B. `1.0`):
+Four files are available on the [Release page](https://github.com/Kinimod9/Traverse-Releases/releases/latest) (`<Version>` = e.g. `1.0`):
 
-| Datei | Inhalt | Wofür |
+| File | Contents | Purpose |
 | :--- | :--- | :--- |
-| `Traverse_Setup_Updater.bat` | Installer & Updater | empfohlener Weg (siehe oben) |
-| `Traverse_Full_v<Version>.zip` | Spiel + Planetendaten | Neuinstallation von Hand |
-| `Traverse_App_v<Version>.zip` | nur das Spiel, ohne Planetendaten | Update von Hand: in den Spielordner entpacken und Dateien ersetzen |
-| `Traverse_Planets_Data.zip` | nur die Planetendaten | Planetendaten reparieren oder ersetzen |
+| `Traverse_Setup_Updater.bat` | Installer & updater | recommended method (see above) |
+| `Traverse_Full_v<Version>.zip` | Game + planet data | manual fresh installation |
+| `Traverse_App_v<Version>.zip` | game only, without planet data | manual update: extract into the game folder and replace existing files |
+| `Traverse_Planets_Data.zip` | planet data only | repair or replace planet data |
 
-Für eine Neuinstallation `Traverse_Full_v<Version>.zip` herunterladen, den kompletten Inhalt in einen **leeren** Ordner entpacken und `Traverse.exe` starten.
+For a fresh installation, download `Traverse_Full_v<Version>.zip`, extract its entire contents into an **empty** folder, and launch `Traverse.exe`.
 
-Prüfsumme selbst kontrollieren (PowerShell, im Download-Ordner):
+Verify the checksum yourself (PowerShell, inside your downloads folder):
 
 ```powershell
 Get-FileHash .\Traverse_Full_v1.0.zip -Algorithm SHA256
 ```
 
-Der Wert muss mit `fullSha256` (Vollpaket) bzw. `sha256` (App-Update) in [`version.json`](version.json) übereinstimmen. Die Werte stehen auch in den Release-Notes.
+The value must match `fullSha256` (full package) or `sha256` (app update) in [`version.json`](version.json). The checksums are also listed in the release notes.
 
 </details>
 
@@ -117,146 +119,146 @@ Der Wert muss mit `fullSha256` (Vollpaket) bzw. `sha256` (App-Update) in [`versi
 
 ## Updates
 
-Ist eine neue Version erschienen, zeigt das Hauptmenü **„Update verfügbar“** an.
+When a new version is released, the main menu displays **“Update available”**.
 
-Zum Aktualisieren startest du **die `Traverse_Setup_Updater.bat` im Spielordner**. Sie erkennt die vorhandene Installation, lädt nur das App-Update (~50 MB) und lässt Planetendaten und Spielstände unberührt. Ist schon die neueste Version installiert, sagt sie Bescheid und lädt nichts.
+To update, run **`Traverse_Setup_Updater.bat` inside the game folder**. It detects your existing installation, downloads only the app update (~50 MB), and leaves your planet data and save files untouched. If you already have the latest version installed, it lets you know and downloads nothing.
 
 > [!NOTE]
-> **Version 1.0:** Die Updater-Datei in den ZIP-Paketen von v1.0 ist eine ältere, fehlerhafte Fassung. Hast du v1.0 per ZIP installiert, lade den Installer bitte einmal über den Download-Knopf neu herunter und starte ihn. Er findet eine Installation im Standardordner, bietet das Update an und ersetzt den alten Updater. Bei einem anderen Ordner die neue Datei vorher in den Spielordner legen.
+> **Version 1.0:** The updater file included in the v1.0 ZIP packages is an older, faulty version. If you installed v1.0 via ZIP, please re-download the installer once using the download button and run it. It will detect an installation in the default folder, offer the update, and replace the old updater. If you used a custom folder, place the new file in the game folder first.
 
 ---
 
-## Steuerung
+## Controls
 
-Mit `H` blendest du im Spiel jederzeit die vollständige Steuerung des aktuellen Fahrzeugs ein.
+Press `H` at any time in-game to display the full controls for your current vehicle.
 
 <table>
-<tr><th>Rover</th><th>Raketen-Hopper</th></tr>
+<tr><th>Rover</th><th>Rocket Hopper</th></tr>
 <tr valign="top"><td>
 
-| Taste | Aktion |
+| Key | Action |
 | :--- | :--- |
-| `W` `A` `S` `D` | Fahren & Lenken |
-| `Leertaste` | Handbremse |
-| `L` | Scheinwerfer an / aus |
-| `R` | Rover aufrichten |
-| `F` | Laser-Scan im Missions-Zielbereich |
-| `V` | Fahrzeug wechseln |
+| `W` `A` `S` `D` | Drive & steer |
+| `Space` | Handbrake |
+| `L` | Headlights on / off |
+| `R` | Flip rover upright |
+| `F` | Laser scan inside mission target area |
+| `V` | Switch vehicle |
 
 </td><td>
 
-| Taste | Aktion |
+| Key | Action |
 | :--- | :--- |
-| `Leertaste` / `Strg` | Hauptschub / Absinken |
-| `W` `A` `S` `D` | Neigen & Flugrichtung (RCS) |
-| `G` | Präzisions-Schub (100 % / 30 %) |
-| `Z` | Schwebe-Modus (0 m/s halten) |
-| `T` | Stabilisierung an / aus |
-| `L` · `R` · `F` | Landescheinwerfer · Aufrichten · Laser-Scan |
-| `V` | Fahrzeug wechseln (nur am Boden) |
+| `Space` / `Ctrl` | Main thrust / descend |
+| `W` `A` `S` `D` | Tilt & flight direction (RCS) |
+| `G` | Precision thrust (100% / 30%) |
+| `Z` | Hover mode (hold 0 m/s) |
+| `T` | Stabilization on / off |
+| `L` · `R` · `F` | Landing lights · Flip upright · Laser scan |
+| `V` | Switch vehicle (on the ground only) |
 
 </td></tr>
 </table>
 
-| Allgemein | Aktion |
+| General | Action |
 | :--- | :--- |
-| `C` · Maus · `Alt` | Kamera-Ansicht · Umsehen · Zoom |
-| `Tab` | Kommandozentrale |
-| `M` · `J` · `U` | Karte / 3D-Globus · Missions-Log · Hangar |
-| `H` | Steuerungshilfe ein / aus |
-| `Esc` | Pause-Menü |
-| `F1` · `F11` | HUD / Telemetrie · Vollbild |
+| `C` · Mouse · `Alt` | Camera view · Look around · Zoom |
+| `Tab` | Command Center |
+| `M` · `J` · `U` | Map / 3D globe · Mission log · Hangar |
+| `H` | Controls overlay on / off |
+| `Esc` | Pause menu |
+| `F1` · `F11` | HUD / telemetry · Fullscreen |
 
 ---
 
-## Systemanforderungen
+## System Requirements
 
-| Komponente | Mindestens |
+| Component | Minimum |
 | :--- | :--- |
-| **Betriebssystem** | Windows 10 oder 11, 64-Bit |
-| **Arbeitsspeicher** | 8 GB RAM |
-| **Grafik** | Grafikkarte mit DirectX 11 oder 12 |
-| **Speicherplatz** | ca. 850 MB nach der Installation; während der Installation vorübergehend ~1,5 GB (2 GB frei empfohlen) |
-| **Internet** | für Download und Updates |
+| **Operating system** | Windows 10 or 11, 64-bit |
+| **Memory** | 8 GB RAM |
+| **Graphics** | GPU with DirectX 11 or 12 |
+| **Disk space** | approx. 850 MB after installation; temporarily ~1.5 GB during installation (2 GB free recommended) |
+| **Internet** | for downloads and updates |
 
-**Speicherorte**
+**Locations**
 
-| Was | Pfad |
+| What | Path |
 | :--- | :--- |
-| Spiel (Standard) | `%LOCALAPPDATA%\Traverse` |
-| Spielstände & Logs | `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse` |
+| Game (default) | `%LOCALAPPDATA%\Traverse` |
+| Save files & logs | `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse` |
 
 ---
 
-## Fehlerbehebung
+## Troubleshooting
 
 <details>
-<summary><b>Windows oder der Virenscanner blockiert die <code>.bat</code></b></summary>
+<summary><b>Windows or antivirus software blocks the <code>.bat</code> file</b></summary>
 <br>
 
-Der Installer ist nicht digital signiert, deshalb warnt SmartScreen: *Weitere Informationen → Trotzdem ausführen*. Blockiert ein Virenscanner die Datei, kannst du ihren Inhalt [hier](installer/Traverse_Setup_Updater.bat) prüfen oder die [manuelle Installation](#installation) per ZIP nutzen.
+The installer is not digitally signed, which is why SmartScreen warns: *More info → Run anyway*. If an antivirus program blocks the file, you can inspect its contents [here](installer/Traverse_Setup_Updater.bat) or use the [manual installation](#installation) via ZIP.
 
 </details>
 
 <details>
-<summary><b>Download bricht ab oder „Prüfsumme stimmt nicht“</b></summary>
+<summary><b>Download fails or “checksum mismatch”</b></summary>
 <br>
 
-Der Download war unvollständig. Den Installer einfach noch einmal starten, die beschädigte Datei wird automatisch gelöscht. Bei instabiler Verbindung hilft die manuelle Installation mit einem Download-Manager.
+The download was incomplete. Simply run the installer again — the corrupted file is deleted automatically. If your connection is unstable, try manual installation with a download manager.
 
 </details>
 
 <details>
-<summary><b>„Traverse läuft noch“ beim Update</b></summary>
+<summary><b>“Traverse is still running” during update</b></summary>
 <br>
 
-Das Spiel vollständig beenden (auch im Task-Manager prüfen) und dann *Enter* drücken.
+Close the game completely (check Task Manager as well), then press *Enter*.
 
 </details>
 
 <details>
-<summary><b>Das Spiel startet nicht oder stürzt ab</b></summary>
+<summary><b>The game won't start or crashes</b></summary>
 <br>
 
-Grafikkartentreiber aktualisieren und sicherstellen, dass `Traverse.exe` und der Ordner `Traverse_Data` im selben Ordner liegen. Bei einer Fehlermeldung bitte ein [Issue](https://github.com/Kinimod9/Traverse-Releases/issues) anlegen und die Datei `Player.log` aus `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse` anhängen, dazu die Traverse-Version und die Windows-Version.
+Update your graphics drivers and make sure `Traverse.exe` and the `Traverse_Data` folder are in the same directory. If you encounter an error, please open an [Issue](https://github.com/Kinimod9/Traverse-Releases/issues) and attach `Player.log` from `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse`, along with your Traverse version and Windows version.
 
 </details>
 
 ---
 
-## Deinstallation
+## Uninstallation
 
-1. Den Spielordner löschen (Standard: `%LOCALAPPDATA%\Traverse`).
-2. Die Desktop-Verknüpfung `Traverse` löschen, falls angelegt.
-3. Optional die Spielstände löschen: `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse`.
-
----
-
-## Online-Verbindungen
-
-Das Spiel selbst baut diese Verbindungen auf:
-
-- **Update-Prüfung:** Das Hauptmenü liest [`version.json`](version.json) aus diesem Repository.
-- **NASA Live-Kacheln** (Einstellung): Kartenkacheln des Mondes werden direkt von [NASA Moon Trek](https://trek.nasa.gov/moon/) geladen.
+1. Delete the game folder (default: `%LOCALAPPDATA%\Traverse`).
+2. Delete the `Traverse` desktop shortcut, if created.
+3. Optionally delete save files: `%USERPROFILE%\AppData\LocalLow\Kinimod9\Traverse`.
 
 ---
 
-## Datenquellen & Danksagung
+## Online Connections
 
-| Himmelskörper | Daten |
+The game itself makes the following connections:
+
+- **Update check:** the main menu reads [`version.json`](version.json) from this repository.
+- **NASA live tiles** (setting): Moon map tiles are loaded directly from [NASA Moon Trek](https://trek.nasa.gov/moon/).
+
+---
+
+## Data Sources & Credits
+
+| Celestial body | Data |
 | :--- | :--- |
-| **Mond** | Höhenmodell NASA LRO LOLA GDR 64 px/° (`LRO-L-LOLA-4-GDR-V1.0`), Oberflächenbild LRO LROC WAC; Live-Kacheln von NASA Moon Trek |
-| **Mars** | Höhenmodell NASA MGS MOLA 32 px/°, Farbmosaik auf Basis von Viking-Daten |
-| **Erde & Sonne** | NASA Visible Earth „Blue Marble“ und „Earth's City Lights“, NASA SVS / SDO & STEREO Sonnenkarte |
+| **Moon** | Elevation model NASA LRO LOLA GDR 64 px/° (`LRO-L-LOLA-4-GDR-V1.0`), surface imagery LRO LROC WAC; live tiles from NASA Moon Trek |
+| **Mars** | Elevation model NASA MGS MOLA 32 px/°, color mosaic based on Viking data |
+| **Earth & Sun** | NASA Visible Earth “Blue Marble” and “Earth's City Lights”, NASA SVS / SDO & STEREO solar map |
 
-Die NASA-Daten sind gemeinfrei (Public Domain). Traverse ist ein unabhängiges Projekt und steht in keiner Verbindung zur NASA, die NASA unterstützt oder empfiehlt es nicht.
+NASA data is in the public domain. Traverse is an independent project and is not affiliated with, endorsed by, or sponsored by NASA.
 
-Erstellt mit Unity. Entwickelt von [Kinimod9](https://github.com/Kinimod9) mit Unterstützung von **Claude** (Anthropic) und **Gemini Code Assist** (Google).
+Made with Unity. Built by [Kinimod9](https://github.com/Kinimod9) with the help of **Claude** (Anthropic) and **Gemini Code Assist** (Google).
 
-<!-- TODO: Nutzungsbedingungen (z. B. "Kostenlos zur privaten Nutzung, Weitergabe nur ueber diese Seite") und Herkunft des Banner-Bilds ergaenzen -->
+<!-- TODO: Add terms of use (e.g. "Free for personal use, redistribution only via this page") and source of the banner image -->
 
 ---
 
 <div align="center">
-<sub>Offizielles Release-Repository für Traverse. Der Quellcode des Spiels ist nicht enthalten, der Installer liegt offen im Ordner <a href="installer/"><code>installer/</code></a>.</sub>
+<sub>Official release repository for Traverse. The game's source code is not included; the installer source is openly available in <a href="installer/"><code>installer/</code></a>.</sub>
 </div>
