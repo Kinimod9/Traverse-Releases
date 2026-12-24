@@ -251,7 +251,7 @@ Das Spiel selbst baut diese Verbindungen auf:
 
 Die NASA-Daten sind gemeinfrei (Public Domain). Traverse ist ein unabhängiges Projekt und steht in keiner Verbindung zur NASA, die NASA unterstützt oder empfiehlt es nicht.
 
-Erstellt mit Unity.
+Erstellt mit Unity. Entwickelt von [Kinimod9](https://github.com/Kinimod9) mit Unterstützung von **Claude** (Anthropic) und **Gemini Code Assist** (Google).
 
 <!-- TODO: Nutzungsbedingungen (z. B. "Kostenlos zur privaten Nutzung, Weitergabe nur ueber diese Seite") und Herkunft des Banner-Bilds ergaenzen -->
 
