@@ -251,7 +251,7 @@ The game itself makes the following connections:
 
 NASA data is in the public domain. Traverse is an independent project and is not affiliated with, endorsed by, or sponsored by NASA.
 
-Made with Unity.
+Made with Unity. Built by [Kinimod9](https://github.com/Kinimod9) with the help of **Claude** (Anthropic) and **Gemini Code Assist** (Google).
 
 <!-- TODO: Add terms of use (e.g. "Free for personal use, redistribution only via this page") and source of the banner image -->
 
