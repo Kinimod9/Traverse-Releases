@@ -1,3 +1,5 @@
+<p align="center"><strong>Deutsch</strong> &nbsp;·&nbsp; <a href="README.en.md">English</a></p>
+
 <div align="center">
 
 <img src="assets/hero-banner.png" width="900" alt="Traverse — Mond- & Mars-Erkundung in 3D" />
